@@ -21,3 +21,5 @@
 4. git push (update trên github)
 
 ----branch
+1. git branch [name stag]
+2. git push -u origin [name stag]
