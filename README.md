@@ -19,3 +19,5 @@
 2. git status (kiểm tra thay đổi)
 3. git commit -m "demo_git1" (cập nhật lại file readme.md)
 4. git push (update trên github)
+
+----
