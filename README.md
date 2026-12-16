@@ -1,5 +1,6 @@
 # demo_git1
 MrNlee
+-----thực hành trên hệ điều hành linux ở trường-----
 1. tạo repo trên github
 2. clone về local - git clone [link git]
 3. git config --global use.email "abc@example.com"
@@ -11,7 +12,7 @@ MrNlee
 
 
 
-
+-----hệ điều hành windows-----
 // sau khi thay đổi trong readme.md
 1. git add readme.md (modified file)
 2. git status (kiểm tra thay đổi)
