@@ -9,4 +9,11 @@ MrNlee
 7. git commit -m "tên file"
 8. git push
 
-tóm tắt lại: tạo repo trên github, sử dụng git clone [link github repo vừa tạo], bỏ qua bước git config --global nếu như dùng windowns, sau đó dùng câu lệnh git status để kiểm tra những gì thay đổi trong file readme.md, git push để upload lên github
+
+
+
+// sau khi thay đổi trong readme.md
+b1: git add readme.md (modified file)
+b2: git status (kiểm tra thay đổi)
+b3: git commit -m "demo_git1" (cập nhật lại file readme.md)
+b4: git push (update trên github)
