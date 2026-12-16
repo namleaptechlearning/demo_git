@@ -1,5 +1,5 @@
 # demo_git1
-MrNlee
+            MrNlee
 -----thực hành trên hệ điều hành linux ở trường-----
 1. tạo repo trên github
 2. clone về local - git clone [link git]
