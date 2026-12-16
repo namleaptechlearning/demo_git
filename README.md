@@ -20,6 +20,24 @@
 3. git commit -m "demo_git1" (cập nhật lại file readme.md)
 4. git push (update trên github)
 
-----branch
+
+----branch các bước phân nhánh
+git checkout main
+git pull origin main
 1. git branch [name stag]
 2. git push -u origin [name stag]
+
+
+---- đồng bộ stag trên git
+1. git checkout main
+2. git pull origin main
+3. git checkout stag-demo
+4. git merge main
+5. git push origin stag-demo
+//Giải thích: Lệnh này lấy code mới nhất của main về máy, gộp (merge) sang nhánh stag-demo, rồi đẩy (push) bản cập nhật lên lại GitHub. Tải lại trang GitHub (F5), thông báo behind main sẽ biến mất.
+
+
+---- xóa nhánh cũ khi đã merge xong
+1. git checkout main
+2. git pull origin main
+3. git branch -d feature/ten-chuc-nang
