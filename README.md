@@ -1,5 +1,5 @@
-# demo_git1
-MrNlee
+# demo_git
+ MrNlee
 
 -----thực hành trên hệ điều hành linux ở trường-----
 1. tạo repo trên github
