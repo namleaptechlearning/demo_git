@@ -37,7 +37,10 @@ git pull origin main
 //Giải thích: Lệnh này lấy code mới nhất của main về máy, gộp (merge) sang nhánh stag-demo, rồi đẩy (push) bản cập nhật lên lại GitHub. Tải lại trang GitHub (F5), thông báo behind main sẽ biến mất.
 
 
----- xóa nhánh cũ khi đã merge xong
+---- xóa nhánh cũ khi đã merge xong, chuyển về main để cập nhật sau đó mới xóa trên local và không ảnh hưởng đến git, nếu chưa merge mà vẫn ép xóa thì thay đổi "-d" --> "-D" để ép xóa
 1. git checkout main
 2. git pull origin main
 3. git branch -d feature/ten-chuc-nang
+
+--- xóa trực tiếp nhánh trên github
+git push origin --delete stag-demo
