@@ -34,6 +34,7 @@ git pull origin main
 3. git checkout stag-demo
 4. git merge main
 5. git push origin stag-demo
+
 //Giải thích: Lệnh này lấy code mới nhất của main về máy, gộp (merge) sang nhánh stag-demo, rồi đẩy (push) bản cập nhật lên lại GitHub. Tải lại trang GitHub (F5), thông báo behind main sẽ biến mất.
 
 
